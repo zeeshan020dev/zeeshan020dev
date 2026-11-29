@@ -49,9 +49,9 @@ what_i_do:
   - Organize tech events bridging academia & industry
 
 currently:
-  - 🎮 Completed Training in Unity3D at CEGA Pakistan
-  - 🏗️ Building the next Unicodrex mentorship series
-  - 📚 Studying C# design patterns & game architecture
+  - Completed Training in Unity3D at CEGA Pakistan
+  - Building the next Unicodrex mentorship series
+  - Studying C# design patterns & game architecture
 
 passionate_about:
   - 🎮 Game development & interactive experiences
@@ -81,36 +81,36 @@ open_to:
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/zeeshan020dev/Interactive-3D-Particle-System">🌌 Interactive 3D Particle System</a></h3>
+      <h3><a href="https://github.com/zeeshan020dev/Interactive-3D-Particle-System">Interactive 3D Particle System</a></h3>
       <p>A real-time, hand-controlled 3D particle physics engine built with Three.js and MediaPipe. Architected entirely by Google Gemini 3.0 via prompt engineering in under 59.3 seconds.</p>
       <img src="https://img.shields.io/github/stars/zeeshan020dev/Interactive-3D-Particle-System?style=for-the-badge&logo=github&labelColor=0d1117&color=00c9ff" />
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/zeeshan020dev/Jarvis-AI-For-Windows-2026">🤖 Jarvis AI For Windows</a></h3>
+      <h3><a href="https://github.com/zeeshan020dev/Jarvis-AI-For-Windows-2026">Jarvis AI For Windows</a></h3>
       <p>A Python-based voice-controlled AI assistant for Windows using Google Gemini API, featuring speech recognition, text-to-speech, AI chat, and system automation.</p>
       <img src="https://img.shields.io/github/stars/zeeshan020dev/Jarvis-AI-For-Windows-2026?style=for-the-badge&logo=github&labelColor=0d1117&color=00c9ff" />
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/zeeshan020dev/Endless-Runner-Game">🏃 Endless Runner Game</a></h3>
+      <h3><a href="https://github.com/zeeshan020dev/Endless-Runner-Game">Endless Runner Game</a></h3>
       <p>Open-source 3D endless runner game built with Unity 6 & C#. Features dynamic lane switching, infinite level generation, and URP graphics.</p>
       <img src="https://img.shields.io/github/stars/zeeshan020dev/Endless-Runner-Game?style=for-the-badge&logo=github&labelColor=0d1117&color=00c9ff" />
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/zeeshan020dev/LinuxTutorialForBeginners">🐧 Linux Guide For Beginners</a></h3>
+      <h3><a href="https://github.com/zeeshan020dev/LinuxTutorialForBeginners">Linux Guide For Beginners</a></h3>
       <p>Beginner-friendly Linux handbook covering setup, essential commands, users, permissions, packages, processes, Bash, cron, filesystem, Nginx, and file transfers.</p>
       <img src="https://img.shields.io/github/stars/zeeshan020dev/LinuxTutorialForBeginners?style=for-the-badge&logo=github&labelColor=0d1117&color=00c9ff" />
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/zeeshan020dev/Ball-Blast-Game">💣 Ball Blast Game</a></h3>
+      <h3><a href="https://github.com/zeeshan020dev/Ball-Blast-Game">Ball Blast Game</a></h3>
       <p>A clean, responsive 3D arcade game built in Unity. Features modular C# gameplay systems, UI state management, and optimized physics, serving as a robust portfolio piece for structured game development.</p>
       <img src="https://img.shields.io/github/stars/zeeshan020dev/Ball-Blast-Game?style=for-the-badge&logo=github&labelColor=0d1117&color=00c9ff" />
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/zeeshan020dev/Car-Obstacle-Game">🚗 Car Obstacle Game</a></h3>
+      <h3><a href="https://github.com/zeeshan020dev/Car-Obstacle-Game">Car Obstacle Game</a></h3>
       <p>An arcade obstacle racer developed in Unity 2021.3+. Implements a polished core loop with responsive driving controls, coin collection mechanics, dynamic win/loss conditional states, and clean scene progression systems.</p>
       <img src="https://img.shields.io/github/stars/zeeshan020dev/Car-Obstacle-Game?style=for-the-badge&logo=github&labelColor=0d1117&color=00c9ff" />
     </td>
