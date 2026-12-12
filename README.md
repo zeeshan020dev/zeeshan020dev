@@ -1,11 +1,11 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=140&section=header&text=Muhammad%20Zeeshan%20Islam&fontSize=42&fontColor=ffffff&fontAlignY=38&fontAlign=50&desc=Community%20Lead%20–%20Unicodrex%20%7C%20Unity%20Game%20Developer%20%7C%20Community%20Builder&descAlignY=62&descSize=15&descAlign=50" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=140&section=header&text=Muhammad%20Zeeshan%20Islam&fontSize=42&fontColor=ffffff&fontAlignY=38&fontAlign=50&desc=Software%20Engineer%20Intern%20–%20Siznam%20and%20Co%20%7C%20Community%20Lead%20–%20Unicodrex&descAlignY=62&descSize=15&descAlign=50" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00C9FF&center=true&vCenter=true&width=650&lines=Unity+Game+Developer+%F0%9F%8E%AE;Community+Lead+%40+Unicodrex+%F0%9F%9A%80;Mentored+500%2B+Students+%F0%9F%A4%9D;Ex-Trainee+%40+CEGA+Pakistan+%F0%9F%8E%93;Open+to+Game+Dev+Internships+%E2%9C%85" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00C9FF&center=true&vCenter=true&width=650&lines=Software+Engineer+Intern+%F0%9F%92%BC;Community+Lead+%40+Unicodrex+%F0%9F%9A%80;Mentored+500%2B+Students+%F0%9F%A4%9D;Learning+Python+as+a+Self-Learner+%F0%9F%90%8D;Open+to+Software+Engineering+Roles+%E2%9C%85" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/🎮%20Open%20to-Game%20Dev%20Internships%20%26%20Junior%20Roles-22c55e?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/💼%20Open%20to-Software%20Engineering%20Internships%20%26%20Junior%20Roles-22c55e?style=for-the-badge" />
 </p>
 
 <p align="center">
@@ -40,28 +40,28 @@
 
 ```yaml
 name: Muhammad Zeeshan Islam
-role: Unity Game Developer | Community Lead @ Unicodrex
+role: Software Engineer Intern @ Siznam & Co. | Community Lead @ Unicodrex
 location: Lahore, Pakistan
 
 what_i_do:
-  - Build games with Unity & C#
+  - Build software & learn Python as a self-learner
   - Mentor Students on GitHub & LinkedIn visibility
   - Organize tech events bridging academia & industry
 
 currently:
-  - Completed Training in Unity3D at CEGA Pakistan
+  - Interning as a Software Engineer at Siznam & Co.
   - Building the next Unicodrex mentorship series
-  - Studying C# design patterns & game architecture
+  - Learning Python through hands-on projects
 
 passionate_about:
-  - 🎮 Game development & interactive experiences
+  - 💻 Software engineering & building useful products
   - 🤝 Community building & student mentorship
   - ⚡ Competitive programming/gaming & hackathons
   - 🔗 Blockchain & cryptocurrency
 
 open_to:
-  - On-site Game Dev & Software Engineer internships (Lahore, Pakistan)
-  - Junior Unity Developer & Software Engineer roles
+  - Remote Software Engineer internships
+  - Junior Software Engineer roles
   - Hackathon collaborations
   - Speaking at student tech events
 ```
@@ -71,7 +71,7 @@ open_to:
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=unity,cs,cpp,c,python,js,html,css,tailwind,bootstrap,firebase,mysql,aws,gcp,github,git,arduino,vscode&perline=9" />
+  <img src="https://skillicons.dev/icons?i=python,js,html,css,tailwind,bootstrap,firebase,mysql,aws,gcp,github,git,arduino,vscode&perline=7" />
 </p>
 
 ---
@@ -121,8 +121,9 @@ open_to:
 
 ## 🏗️ What I'm Currently Working On
 
+- 💼 Interning as a **Software Engineer** at **Siznam & Co.**
 - 🌐 Growing [Unicodrex](https://www.linkedin.com/company/unicodrex) — structured mentorship series for students targeting their first tech role
-- 📚 Deepening knowledge in **Python**
+- 📚 Learning **Python** as a self-learner
 
 ---
 
@@ -180,8 +181,8 @@ I co-established Unicodrex to close the gap between what universities teach and 
 
 ## 📬 Let's Connect
 
-I'm actively looking for **on-site/remote Game Dev, Software & DevOps Engineer internships or junior roles** in all over the world.
-If you're hiring, mentoring, or just want to talk games and community, reach out to me.
+I'm actively looking for **remote Software internships or junior roles**.
+If you're hiring, mentoring, or just want to talk software and community, reach out to me.
 
 <p align="center">
   <a href="https://linkedin.com/in/zeeshan020">
